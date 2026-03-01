@@ -3,8 +3,10 @@
   "version": "1.0.0",
   "description": "檢查 coin size 的 denom 是否在範圍內",
   "main": "src/index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+"scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "test:watch": "jest --watch",
     "format": "prettier --config .prettierrc --write .",
     "lint": "eslint . --ext .ts --ext .mts"
   },
@@ -22,6 +24,7 @@
     "node-xlsx": "^0.21.0"
   },
   "devDependencies": {
-    "@types/big.js": "^6.1.6"
+    "@types/big.js": "^6.1.6",
+    "jest": "^30.2.0"
   }
 }
